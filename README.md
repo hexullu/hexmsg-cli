@@ -6,11 +6,20 @@ AI-powered commit message generator for developers.
 
 ## Features
 
-- 🤖 **AI-Powered**: Uses Google AI to generate intelligent commit messages
+- 🤖 **AI-Powered**: Uses Google Gemini 2.5 Flash to generate intelligent commit messages
 - 🔍 **Smart Analysis**: Analyzes git diffs to understand code changes
 - ⚡ **Fast**: Get commit message suggestions in seconds
 - 🔒 **Secure**: Your API key is stored locally and securely
 - 🚀 **Easy to Use**: Simple commands for everyday workflow
+
+## Prerequisites
+
+**⚠️ Important:** Before using hexmsg, you must set up your Google AI API key.
+
+hexmsg uses **Google Gemini 2.5 Flash** model to generate commit messages. You'll need a Google AI API key to use this tool.
+
+1. Get your API key from [Google AI Studio](https://aistudio.google.com/app/apikey)
+2. Set it up using: `hexmsg config set-key <your-api-key>`
 
 ## Installation
 
@@ -116,17 +125,28 @@ make build
 
 ## Quick Start
 
-1. **Set your Google AI API key**:
+**⚠️ First-time setup (required):**
+
+1. **Get your Google AI API key** from [Google AI Studio](https://aistudio.google.com/app/api-keys)
+
+2. **Set your API key**:
    ```bash
    hexmsg config set-key YOUR_API_KEY
    ```
 
-2. **Suggest a commit message**:
+3. **Verify setup**:
+   ```bash
+   hexmsg config get-key
+   ```
+
+**Now you're ready to use hexmsg:**
+
+4. **Suggest a commit message**:
    ```bash
    hexmsg suggest
    ```
    
-   This will analyze your staged changes and suggest a commit message. You'll be asked to confirm (y/n) before applying it.
+   This will analyze your staged changes and suggest a commit message using Google Gemini 2.5 Flash. You'll be asked to confirm (y/n) before applying it.
 
 ## Commands
 
@@ -197,9 +217,11 @@ make run
 
 ## License
 
-[License to be added]
+This project is licensed under the Hexullu License. See [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
-[Contributing guidelines to be added]
+Contributions are welcome! Please read the [LICENSE](LICENSE) file to understand the terms and conditions for contributing to this project.
+
+Contributions should be made through pull requests to the official repository at https://github.com/hexullu/hexmsg.
 

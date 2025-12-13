@@ -4,7 +4,7 @@
 BINARY_NAME=hexmsg
 
 # Version
-VERSION?=0.1.0
+VERSION?=1.0.0
 
 # Build directory
 BUILD_DIR=build

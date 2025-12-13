@@ -1,0 +1,70 @@
+Hexullu License
+
+Copyright (c) 2025 Hexullu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use
+the Software for generating commit messages, subject to the following conditions:
+
+1. ATTRIBUTION AND BRANDING
+   The Software must retain the original name "hexmsg" and must include
+   attribution to Hexullu in all distributions and derivative works. You may
+   not rebrand, rename, or claim ownership of the Software or any derivative
+   works.
+
+2. PERSONAL USE AND LOCAL MODIFICATIONS
+   You may clone, download, and use the Software locally for personal use.
+   You may modify the Software for your personal use, but such modifications
+   may not be redistributed, reuploaded, or shared in any form without
+   explicit written permission from Hexullu.
+
+3. CONTRIBUTIONS
+   Contributions to the Software may only be made through the official Hexullu
+   repository at https://github.com/hexullu/hexmsg via pull requests.
+   Forking this repository for the purpose of creating a separate project,
+   reuploading to another repository, or creating derivative works is not
+   permitted without explicit written permission from Hexullu.
+
+4. REDISTRIBUTION AND DISTRIBUTION
+   Redistribution of the Software, whether modified or unmodified, is not
+   permitted. Only Hexullu may distribute official releases and binaries of
+   the Software. You may not:
+   - Upload the Software to other repositories or platforms
+   - Distribute modified or unmodified copies of the Software
+   - Create derivative works based on the Software
+   - Rebrand or rename the Software
+
+5. COMMERCIAL USE
+   Commercial use of the Software is not permitted without explicit written
+   permission from Hexullu. This includes, but is not limited to:
+   - Using the Software in commercial projects or services
+   - Integrating the Software into commercial products
+   - Offering the Software as part of a commercial service
+
+6. THIRD-PARTY SERVICES
+   The Software uses Google Gemini 2.5 Flash API. By using this Software, you
+   agree to comply with Google's Terms of Service and API usage policies.
+   Hexullu is not responsible for any violations of Google's terms that may
+   occur through your use of this Software. You are responsible for obtaining
+   and managing your own Google AI API key.
+
+7. DISCLAIMER
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+8. AI MODEL DISCLAIMER
+   This Software uses artificial intelligence (AI) models provided by third
+   parties. The AI-generated content may contain errors, inaccuracies, or
+   inappropriate content. Hexullu does not guarantee the accuracy, reliability,
+   or suitability of AI-generated commit messages. Users are responsible for
+   reviewing and validating all AI-generated content before use.
+
+For commercial licensing, permissions beyond the scope of this license, or
+any questions regarding this license, please contact Hexullu at:
+https://hexullu.com/contact
+
