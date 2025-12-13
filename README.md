@@ -118,8 +118,8 @@ source ~/.zshrc  # or source ~/.bash_profile
 ### From Source
 
 ```bash
-git clone https://github.com/hexullu/hexmsg.git
-cd hexmsg
+git clone https://github.com/hexullu/hexmsg-cli.git
+cd hexmsg-cli
 make build
 ```
 
@@ -223,5 +223,5 @@ This project is licensed under the Hexullu License. See [LICENSE](LICENSE) file 
 
 Contributions are welcome! Please read the [LICENSE](LICENSE) file to understand the terms and conditions for contributing to this project.
 
-Contributions should be made through pull requests to the official repository at https://github.com/hexullu/hexmsg.
+Contributions should be made through pull requests to the official repository at https://github.com/hexullu/hexmsg-cli.
 

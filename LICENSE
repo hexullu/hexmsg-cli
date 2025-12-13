@@ -20,7 +20,7 @@ the Software for generating commit messages, subject to the following conditions
 
 3. CONTRIBUTIONS
    Contributions to the Software may only be made through the official Hexullu
-   repository at https://github.com/hexullu/hexmsg via pull requests.
+   repository at https://github.com/hexullu/hexmsg-cli via pull requests.
    Forking this repository for the purpose of creating a separate project,
    reuploading to another repository, or creating derivative works is not
    permitted without explicit written permission from Hexullu.

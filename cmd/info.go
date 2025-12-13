@@ -44,7 +44,7 @@ configuration status, and other relevant details.`,
 		}
 		
 		fmt.Println()
-		fmt.Println("For more information, visit: https://github.com/hexullu/hexmsg")
+		fmt.Println("For more information, visit: https://github.com/hexullu/hexmsg-cli")
 		
 		return nil
 	},
