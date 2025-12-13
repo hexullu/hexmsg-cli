@@ -25,17 +25,20 @@ hexmsg uses **Google Gemini 2.5 Flash** model to generate commit messages. You'l
 
 ### From Release
 
-1. **Download** the latest release for your platform:
-   - **Linux (amd64)**: `linux-amd64/hexmsg`
-   - **macOS (amd64)**: `darwin-amd64/hexmsg` (Intel)
-   - **macOS (arm64)**: `darwin-arm64/hexmsg` (Apple Silicon)
-   - **Windows (amd64)**: `windows-amd64/hexmsg`
+1. **Download** the latest release for your platform from [GitHub Releases](https://github.com/hexullu/hexmsg-cli/releases/latest):
+   - **Linux (amd64)**: `hexmsg-*-linux-amd64.zip`
+   - **macOS (amd64)**: `hexmsg-*-darwin-amd64.zip` (Intel)
+   - **macOS (arm64)**: `hexmsg-*-darwin-arm64.zip` (Apple Silicon)
+   - **Windows (amd64)**: `hexmsg-*-windows-amd64.zip`
 
-2. **Install** the binary to make it available globally:
+2. **Extract** the ZIP file and **install** the binary to make it available globally:
 
 #### Linux
 
 ```bash
+# Extract the ZIP file
+unzip hexmsg-*-linux-amd64.zip
+
 # Make executable
 chmod +x hexmsg
 
@@ -48,6 +51,9 @@ hexmsg --version
 
 **Alternative (user-only installation):**
 ```bash
+# Extract the ZIP file
+unzip hexmsg-*-linux-amd64.zip
+
 # Create ~/bin if it doesn't exist
 mkdir -p ~/bin
 
@@ -64,6 +70,9 @@ source ~/.bashrc  # or source ~/.zshrc
 #### macOS
 
 ```bash
+# Extract the ZIP file (use darwin-arm64.zip for Apple Silicon)
+unzip hexmsg-*-darwin-amd64.zip  # or hexmsg-*-darwin-arm64.zip
+
 # Make executable
 chmod +x hexmsg
 
@@ -76,6 +85,9 @@ hexmsg --version
 
 **Alternative (user-only installation):**
 ```bash
+# Extract the ZIP file (use darwin-arm64.zip for Apple Silicon)
+unzip hexmsg-*-darwin-amd64.zip  # or hexmsg-*-darwin-arm64.zip
+
 # Create ~/bin if it doesn't exist
 mkdir -p ~/bin
 
@@ -93,8 +105,9 @@ source ~/.zshrc  # or source ~/.bash_profile
 
 **Option 1: Install to System PATH (Recommended)**
 
-1. Copy `hexmsg` to a permanent location (e.g., `C:\Program Files\hexmsg\`)
-2. Add to PATH:
+1. Extract the ZIP file (`hexmsg-*-windows-amd64.zip`)
+2. Copy `hexmsg.exe` to a permanent location (e.g., `C:\Program Files\hexmsg\`)
+3. Add to PATH:
    - Press `Win + R`, type `sysdm.cpl`, press Enter
    - Go to "Advanced" tab → "Environment Variables"
    - Under "System variables", find "Path" and click "Edit"
@@ -105,8 +118,9 @@ source ~/.zshrc  # or source ~/.bash_profile
 
 **Option 2: Install to User PATH**
 
-1. Copy `hexmsg` to `C:\Users\YourUsername\bin\` (create folder if needed)
-2. Add to User PATH:
+1. Extract the ZIP file (`hexmsg-*-windows-amd64.zip`)
+2. Copy `hexmsg.exe` to `C:\Users\YourUsername\bin\` (create folder if needed)
+3. Add to User PATH:
    - Press `Win + R`, type `sysdm.cpl`, press Enter
    - Go to "Advanced" tab → "Environment Variables"
    - Under "User variables", find "Path" (or create it) and click "Edit"
